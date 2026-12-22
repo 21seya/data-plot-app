@@ -1,0 +1,333 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,status
+PED-1145,28/06/2025,CUST-008,Brasília,Esportes,Tapete de Yoga,1,86.86,Pendente
+PED-1167,2025-08-22,CUST-069,Salvador,Eletrônicos,Teclado Mecânico,1,361.30,pendente
+PED-1148,2025-05-01,CUST-027,Salvador,Livros,SQL Prático,2,74.89,CONCLUIDO
+PED-1133,2025-05-17,CUST-040, Belo Horizonte ,Esportes,Relógio Esportivo,1,409.11,CONCLUIDO
+PED-1184,2025-06-26,CUST-064,São Paulo,Moda,Camiseta Algodão,2,78.45,Concluído
+PED-1129,2025-01-09,CUST-066,Curitiba,Casa e Cozinha,Liquidificador,1,181.97,concluido 
+PED-1138,17/01/2025,CUST-009,São Paulo,Moda,Mochila Urbana,1,201.24,concluido 
+PED-1313,30/06/2025,CUST-080,Rio de Janeiro,Eletrônicos,Mouse Sem Fio,2,124.91,concluido 
+PED-1093,2025-11-06,CUST-027,São Paulo,Esportes,Tapete de Yoga,2,92.71,Concluído
+PED-1044,2025-10-27,CUST-110,Recife,Livros,SQL Prático,2,75.25,Concluído
+PED-1292, 2025-05-02 ,CUST-053,Belo Horizonte,Eletrônicos,"Monitor 24""",3,913.16,concluído
+PED-1211,2025-12-10,CUST-089,Belo Horizonte,Eletrônicos,Mouse Sem Fio,2,133.03,concluído
+PED-1188,2025-10-25,CUST-097,Belo Horizonte,Casa e Cozinha,Luminária de Mesa,2,94.51,CONCLUIDO
+PED-1265,2025-10-07,CUST-076,São Paulo,Moda,Boné Clássico,2,60.28,concluido 
+PED-1113,2025-12-24,CUST-041, São Paulo ,Eletrônicos,"Monitor 24""",1,882.16,concluído
+PED-1252,2025-12-04,CUST-067,Belo Horizonte,Moda,Camiseta Algodão,4,76.58,Concluído
+PED-1249,08/07/2025,CUST-048,São Paulo,Esportes,Kit Elásticos,2,68.10,concluido 
+PED-1180,10/07/2025,CUST-093,Curitiba,Esportes,Relógio Esportivo,3,388.93,CONCLUIDO
+PED-1277,2025-09-01,CUST-026,São Paulo,Casa e Cozinha,Air Fryer 4L,2,480.90,concluído
+PED-1077,04/11/2025,CUST-034,Rio de Janeiro,Livros,Python para Análise de Dados,3,124.12, cancelled 
+PED-1096,2025-11-05,CUST-085,Curitiba,Livros,Python para Análise de Dados,1,119.65,concluído
+PED-1039,03/01/2025,CUST-097,Brasília, Eletrônicos ,"Monitor 24""",1,927.27,concluido 
+PED-1267,2025-11-26,CUST-008,São Paulo,Esportes,Tapete de Yoga,2,93.01,cancelado
+PED-1299,2025-08-26,CUST-060,Brasília,Livros,Python para Análise de Dados,3,120.90,pendente
+PED-1310,2025-04-08,CUST-062,Rio de Janeiro,Eletrônicos,Fone Bluetooth,2,197.63, cancelled 
+PED-1294,2025-02-21,CUST-066,Fortaleza,Moda,Boné Clássico,2,60.55,concluído
+PED-1121,2025-05-24,CUST-099,Curitiba,Esportes,Relógio Esportivo,1,386.27, completed 
+PED-1181,2025-01-16,CUST-085,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,335.55, completed 
+PED-1102,2025-11-20,CUST-048,São Paulo,Moda,Boné Clássico,1,59.48, completed 
+PED-1189,2025-05-31,CUST-034,Rio de Janeiro,Livros,Entendendo Algoritmos,1,94.23,CONCLUIDO
+PED-1318,2025-09-06,CUST-002,Porto Alegre,Casa e Cozinha,Luminária de Mesa,3,98.86,cancelado
+PED-1023,2025-05-12,CUST-041,Recife,Eletrônicos,Fone Bluetooth,1,199.37,pendente
+PED-1094,2025-12-27,CUST-017, Curitiba ,Casa e Cozinha,Cafeteira Elétrica,2,209.47,Concluído
+PED-1115, 2025-12-07 ,CUST-074,Porto Alegre,Moda,Boné Clássico,1,57.81,concluído
+PED-1283,05/05/2025,CUST-059,Recife,Eletrônicos,Webcam Full HD,2,256.94,Concluído
+PED-1073,2025-06-21,CUST-101,Belo Horizonte,Eletrônicos,Mouse Sem Fio,2,133.35,concluido 
+PED-1035,2025-07-28,CUST-086,Belo Horizonte,Livros,Storytelling com Dados,1,106.51,concluido 
+PED-1008, 2025-09-17 ,CUST-019,Rio de Janeiro,Casa e Cozinha,Luminária de Mesa,1,97.86, completed 
+PED-1125,2025-12-06,CUST-019,Brasília, Eletrônicos ,Teclado Mecânico,2,362.94,pending
+PED-1205,10/03/2025,CUST-039,Rio de Janeiro,Casa e Cozinha,Cafeteira Elétrica,1,214.97,concluído
+PED-1021,2025-07-27,CUST-110,Curitiba,Eletrônicos,Webcam Full HD,1,242.05,Concluído
+PED-1228,19/05/2025,CUST-032,Salvador,Livros,Entendendo Algoritmos,1,91.09,concluido 
+PED-1026,2025-04-06,CUST-082, Brasília ,Esportes,Relógio Esportivo,1,415.29,concluido 
+PED-1255,2025-05-15,CUST-034,Brasília, Eletrônicos ,Teclado Mecânico,2,342.66, completed 
+PED-1276,2025-05-06,CUST-031,São Paulo,Livros,SQL Prático,1,74.83,concluído
+PED-1185,2025-04-22,CUST-029,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,3,391.43,Pendente
+PED-1285,2025-01-19,CUST-036, Belo Horizonte ,Esportes,Corda de Pular,2,49.41,CONCLUIDO
+PED-1269, 2025-09-06 ,CUST-046,São Paulo,Esportes,Tapete de Yoga,1,92.00,Concluído
+PED-1303,2025-06-05,CUST-002,Recife,Esportes,Tapete de Yoga,1,85.44,Concluído
+PED-1254,2025-04-06,CUST-100,Salvador,Eletrônicos,Teclado Mecânico,1,347.74,concluído
+PED-1136, 2025-07-03 ,CUST-092,Belo Horizonte,Livros,Storytelling com Dados,1,112.39,canceled
+PED-1036,2025-05-13,CUST-071,Brasília,Moda,Mochila Urbana,1,205.61,CONCLUIDO
+PED-1017,2025-06-20,CUST-094,São Paulo,Eletrônicos,Fone Bluetooth,1,186.85,Cancelado
+PED-1170,2025-05-24,CUST-038,Curitiba,Casa e Cozinha,Air Fryer 4L,2,465.37,concluido 
+PED-1012,2025-08-09,CUST-100,Recife,Eletrônicos,Webcam Full HD,1,237.89, PENDENTE 
+PED-1090, 2025-06-11 ,CUST-048,Porto Alegre,Esportes,Relógio Esportivo,2,408.04,cancelado
+PED-1005,2025-04-16,CUST-038,Fortaleza,Casa e Cozinha,Cafeteira Elétrica,1,218.88,Cancelado
+PED-1264,23/09/2025,CUST-035,Curitiba,Eletrônicos,Teclado Mecânico,2,366.37,Concluído
+PED-1293,2025-10-13,CUST-091,Porto Alegre,Livros,Entendendo Algoritmos,3,89.53,CONCLUIDO
+PED-1168,2025-12-14,CUST-038,Recife,Eletrônicos,Mouse Sem Fio,2,123.93, PENDENTE 
+PED-1220,2025-07-30,CUST-054,Curitiba,Esportes,Relógio Esportivo,1,398.47,Concluído
+PED-1030,20/06/2025,CUST-086,Brasília,Casa e Cozinha,Liquidificador,1,183.52,concluído
+PED-1237,2025-11-07,CUST-032,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,353.00,concluído
+PED-1261,2025-11-30,CUST-062,São Paulo,Moda,Camiseta Algodão,1,77.50,canceled
+PED-1010,2025-04-26,CUST-071,Brasília,Eletrônicos,Fone Bluetooth,2,190.60,CONCLUIDO
+PED-1302,2025-08-23,CUST-021, Belo Horizonte ,Eletrônicos,Teclado Mecânico,2,354.17,concluido 
+PED-1270,2025-06-12,CUST-099,Fortaleza,Eletrônicos,Teclado Mecânico,2,364.22,Pendente
+PED-1156,2025-10-13,CUST-103,Belo Horizonte,Livros,Arquitetura Limpa,2,95.05, completed 
+PED-1312,2025-05-31,CUST-087,Rio de Janeiro,Eletrônicos,Fone Bluetooth,3,197.31,Concluído
+PED-1118,2025-11-27,CUST-043,São Paulo,Casa e Cozinha,Liquidificador,1,182.71,Concluído
+PED-1206,2025-07-24,CUST-079,São Paulo,Eletrônicos,Teclado Mecânico,1,365.19, completed 
+PED-1209,2025-08-12,CUST-088,Salvador,Eletrônicos,"Monitor 24""",4,873.77,cancelado
+PED-1001,2025-09-16,CUST-004,Salvador,Casa e Cozinha,Air Fryer 4L,1,440.75, completed 
+PED-1075,2025-10-24,CUST-091, Recife ,Livros,Entendendo Algoritmos,4,92.53,Concluído
+PED-1239,2025-08-29,CUST-068,Recife,Eletrônicos,Mouse Sem Fio,3,124.25,canceled
+PED-1022,2025-08-24,CUST-006,Curitiba,Livros,SQL Prático,2,73.52,CONCLUIDO
+PED-1203,21/02/2025,CUST-012,São Paulo,Livros,SQL Prático,1,74.21,CONCLUIDO
+PED-1146,2025-11-21,CUST-033,São Paulo,Esportes,Kit Elásticos,1,68.52, completed 
+PED-1162,16/08/2025,CUST-029,Fortaleza,Moda,Mochila Urbana,2,203.70,concluido 
+PED-1306,2025-01-11,CUST-065,São Paulo, Moda ,Tênis Casual,1,283.83, completed 
+PED-1291,2025-10-25,CUST-089,São Paulo,Eletrônicos,"Monitor 24""",1,931.74,Concluído
+PED-1119,2025-06-07,CUST-102,Rio de Janeiro,Casa e Cozinha,Luminária de Mesa,1,97.13,concluído
+PED-1099,2025-10-19,CUST-041,Belo Horizonte,Moda,Mochila Urbana,4,203.63,concluído
+PED-1063,2025-04-18,CUST-091,Rio de Janeiro,Livros,Python para Análise de Dados,2,124.98,canceled
+PED-1105,2025-12-16,CUST-077,São Paulo,Eletrônicos,Teclado Mecânico,1,353.62,CONCLUIDO
+PED-1087,2025-12-21,CUST-019,Salvador, Casa e Cozinha ,Jogo de Panelas,4,400.85,concluido 
+PED-1275,2025-09-21,CUST-078,Recife,Casa e Cozinha,Cafeteira Elétrica,1,213.43, completed 
+PED-1241,2025-06-22,CUST-090,Belo Horizonte,Esportes,Corda de Pular,2,48.79, completed 
+PED-1067,2025-08-02,CUST-057,Recife,Casa e Cozinha,Luminária de Mesa,1,98.50,pending
+PED-1247,2025-11-10,CUST-092,Salvador,Livros,Arquitetura Limpa,1,94.11,CONCLUIDO
+PED-1037,2025-07-15,CUST-102,Salvador,Eletrônicos,Mouse Sem Fio,1,130.71,Concluído
+PED-1070,2025-04-06,CUST-071,São Paulo,Moda,Camiseta Algodão,3,79.78, completed 
+PED-1033,2025-11-06,CUST-056,Curitiba, Esportes ,Garrafa Térmica 1L,1,115.88,concluido 
+PED-1169,2025-12-02,CUST-018,Brasília,Livros,Storytelling com Dados,1,105.64,concluido 
+PED-1320,2025-03-01,CUST-064,Salvador,Eletrônicos,Fone Bluetooth,1,181.09,concluído
+PED-1049,2025-11-01,CUST-022,Curitiba,Eletrônicos,Teclado Mecânico,4,335.80,CONCLUIDO
+PED-1153,2025-07-23,CUST-108,Porto Alegre,Livros,Storytelling com Dados,1,113.72,CONCLUIDO
+PED-1088,2025-09-29,CUST-087,Rio de Janeiro,Livros,Storytelling com Dados,1,106.97, completed 
+PED-1006,14/12/2025,CUST-083,São Paulo,Casa e Cozinha,Luminária de Mesa,2,92.29, completed 
+PED-1032,2025-06-16,CUST-108,Curitiba, Eletrônicos ,Fone Bluetooth,3,185.37,CONCLUIDO
+PED-1236,2025-03-15,CUST-053,Curitiba,Livros,Arquitetura Limpa,1,91.11, completed 
+PED-1079,2025-11-27,CUST-057,São Paulo,Moda,Tênis Casual,1,288.19,CONCLUIDO
+PED-1198,2025-12-11,CUST-070,Curitiba,Eletrônicos,Teclado Mecânico,3,343.02,Pendente
+PED-1266,28/01/2025,CUST-078,São Paulo,Esportes,Relógio Esportivo,1,415.67,Concluído
+PED-1238,2025-08-02,CUST-066,São Paulo,Livros,Storytelling com Dados,2,113.02,Cancelado
+PED-1127,2025-11-17,CUST-098,Porto Alegre,Livros,SQL Prático,1,71.75,Concluído
+PED-1086,2025-06-03,CUST-065,Recife,Casa e Cozinha,Liquidificador,3,187.89, PENDENTE 
+PED-1227,2025-12-28,CUST-087,Brasília,Casa e Cozinha,Jogo de Panelas,3,408.16,Cancelado
+PED-1152,2025-12-30,CUST-060,Belo Horizonte,Moda,Camiseta Algodão,1,83.46,Concluído
+PED-1084,2025-04-17,CUST-103,Rio de Janeiro,Casa e Cozinha,Luminária de Mesa,1,97.94,Concluído
+PED-1117, 2025-05-24 ,CUST-077,São Paulo,Moda,Tênis Casual,1,281.52,CONCLUIDO
+PED-1106,2025-06-21,CUST-028,Salvador,Eletrônicos,Mouse Sem Fio,1,126.20,concluido 
+PED-1157, 2025-11-20 ,CUST-076,Rio de Janeiro,Esportes,Corda de Pular,1,50.21,concluído
+PED-1196,2025-12-29,CUST-029,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,187.61,concluído
+PED-1200,2025-10-24,CUST-045,São Paulo,Livros,Arquitetura Limpa,3,93.39, completed 
+PED-1080,2025-10-02,CUST-024,São Paulo,Eletrônicos,Webcam Full HD,3,252.89, completed 
+PED-1160, 2025-06-21 ,CUST-027,Belo Horizonte,Esportes,Relógio Esportivo,3,408.41,Concluído
+PED-1124,2025-09-02,CUST-033,São Paulo,Livros,Storytelling com Dados,1,105.53,cancelado
+PED-1218,20/05/2025,CUST-059,São Paulo,Livros,SQL Prático,4,73.50,concluido 
+PED-1047, 2025-12-18 ,CUST-054, Rio de Janeiro ,Eletrônicos,"Monitor 24""",1,903.45, PENDENTE 
+PED-1122,20/06/2025,CUST-087,Salvador,Livros,SQL Prático,1,76.76, completed 
+PED-1043,2025-08-11,CUST-054, São Paulo ,Livros,Entendendo Algoritmos,3,90.66, completed 
+PED-1262,2025-01-10,CUST-049,Salvador,Moda,Camiseta Algodão,1,79.78,canceled
+PED-1233,2025-03-21,CUST-051,Porto Alegre, Casa e Cozinha ,Jogo de Panelas,2,396.92,concluido 
+PED-1244, 2025-10-16 ,CUST-022,Rio de Janeiro,Moda,Tênis Casual,2,266.73,CANCELADO
+PED-1029,24/12/2025,CUST-096,São Paulo,Casa e Cozinha,Air Fryer 4L,4,473.26,cancelado
+PED-1186,2025-02-09,CUST-058,Brasília,Eletrônicos,Webcam Full HD,2,242.17, completed 
+PED-1300,2025-10-02,CUST-068,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,339.03, completed 
+PED-1104,2025-06-16,CUST-019,Salvador,Eletrônicos,Fone Bluetooth,2,184.49,CONCLUIDO
+PED-1170,2025-05-24,CUST-038,Curitiba,Casa e Cozinha,Air Fryer 4L,2,465.37,concluido 
+PED-1041,2025-12-06,CUST-058,Recife,Livros,Entendendo Algoritmos,1,87.63, completed 
+PED-1130,2025-06-01,CUST-068,Curitiba,Esportes,Corda de Pular,1,51.76,concluido 
+PED-1018, 2025-03-29 ,CUST-060,Rio de Janeiro,Eletrônicos,"Monitor 24""",2,931.93, completed 
+PED-1234,2025-07-03,CUST-002,Porto Alegre,Eletrônicos,"Monitor 24""",2,897.89,concluído
+PED-1164,2025-05-27,CUST-057,Porto Alegre,Livros,Arquitetura Limpa,1,95.27, PENDENTE 
+PED-1057,08/08/2025,CUST-098,Porto Alegre,Casa e Cozinha,Air Fryer 4L,2,448.74, completed 
+PED-1135,2025-05-02,CUST-011,Salvador,Eletrônicos,"Monitor 24""",2,928.91,CONCLUIDO
+PED-1082,2025-10-05,CUST-059,Brasília,Casa e Cozinha,Jogo de Panelas,3,373.70,CONCLUIDO
+PED-1019,21/11/2025,CUST-022,Belo Horizonte,Livros,Arquitetura Limpa,3,98.72,concluído
+PED-1208,2025-05-10,CUST-089,Porto Alegre,Esportes,Tapete de Yoga,1,87.92,CANCELADO
+PED-1126,2025-12-30,CUST-048,São Paulo, Moda ,Tênis Casual,3,284.10,Cancelado
+PED-1078,2025-07-21,CUST-070,São Paulo,Eletrônicos,Teclado Mecânico,2,364.21,pendente
+PED-1183,2025-05-19,CUST-039,Recife,Esportes,Tapete de Yoga,1,87.88, completed 
+PED-1083,26/12/2025,CUST-085,Rio de Janeiro,Eletrônicos,Webcam Full HD,3,256.86,pending
+PED-1250,2025-08-12,CUST-102, Rio de Janeiro ,Eletrônicos,"Monitor 24""",1,903.64,concluído
+PED-1194,2025-08-07,CUST-053,São Paulo,Esportes,Kit Elásticos,1,68.41,concluido 
+PED-1040,2025-07-08,CUST-103,Belo Horizonte,Esportes,Corda de Pular,2,52.15,canceled
+PED-1120,2025-12-17,CUST-063,São Paulo,Casa e Cozinha,Air Fryer 4L,1,474.81, completed 
+PED-1316, 2025-07-01 ,CUST-009,Rio de Janeiro,Moda,Tênis Casual,2,284.88, completed 
+PED-1175,12/08/2025,CUST-065,São Paulo,Esportes,Tapete de Yoga,1,93.09,Concluído
+PED-1290,03/03/2025,CUST-004,Rio de Janeiro,Livros,SQL Prático,1,78.35, completed 
+PED-1251, 2025-11-21 ,CUST-094,Rio de Janeiro,Casa e Cozinha,Luminária de Mesa,4,94.73,Pendente
+PED-1289,2025-11-17,CUST-108,São Paulo,Eletrônicos,"Monitor 24""",1,887.34,CONCLUIDO
+PED-1034, 2025-10-15 ,CUST-095,Salvador,Casa e Cozinha,Liquidificador,1,187.98, PENDENTE 
+PED-1260,2025-10-02,CUST-023,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,186.80, completed 
+PED-1143,2025-11-10,CUST-071,São Paulo,Eletrônicos,Fone Bluetooth,1,199.39, completed 
+PED-1314,2025-11-09,CUST-084,Recife,Casa e Cozinha,Cafeteira Elétrica,1,224.88,Pendente
+PED-1110,2025-06-30,CUST-014,Rio de Janeiro,Esportes,Relógio Esportivo,1,394.84,CONCLUIDO
+PED-1011,19/12/2025,CUST-093,Rio de Janeiro,Esportes,Tapete de Yoga,1,86.36, completed 
+PED-1309,2025-11-05,CUST-064, São Paulo ,Casa e Cozinha,Liquidificador,3,188.41,concluido 
+PED-1031,2025-07-09,CUST-040,Brasília,Casa e Cozinha,Air Fryer 4L,1,444.91,concluído
+PED-1132,03/10/2025,CUST-090,Belo Horizonte,Casa e Cozinha,Air Fryer 4L,1,471.68,CONCLUIDO
+PED-1045,2025-06-11,CUST-086,Porto Alegre,Livros,Arquitetura Limpa,3,98.88,pendente
+PED-1048,2025-01-20,CUST-004,Fortaleza,Casa e Cozinha,Cafeteira Elétrica,2,214.15,concluído
+PED-1020,2025-07-07,CUST-055, Porto Alegre ,Esportes,Relógio Esportivo,1,390.89,pendente
+PED-1046,2025-02-11,CUST-055,São Paulo,Livros,Arquitetura Limpa,1,93.75,CONCLUIDO
+PED-1115, 2025-12-07 ,CUST-074,Porto Alegre,Moda,Boné Clássico,1,57.81,concluído
+PED-1301,25/11/2025,CUST-024,Salvador,Livros,Storytelling com Dados,2,106.35,concluído
+PED-1028,14/03/2025,CUST-017,São Paulo,Moda,Tênis Casual,3,271.79,concluído
+PED-1051,07/08/2025,CUST-085,Rio de Janeiro,Esportes,Kit Elásticos,1,69.34,concluido 
+PED-1155,2025-03-01,CUST-013, Rio de Janeiro ,Moda,Boné Clássico,3,61.43, completed 
+PED-1140,03/11/2025,CUST-091,Belo Horizonte,Esportes,Kit Elásticos,2,73.39,Concluído
+PED-1273,2025-02-20,CUST-062,Salvador, Esportes ,Tapete de Yoga,1,86.07,CANCELADO
+PED-1095,2025-03-05,CUST-054,Curitiba,Eletrônicos,"Monitor 24""",1,887.48,concluido 
+PED-1282,2025-06-29,CUST-106,Porto Alegre,Esportes,Kit Elásticos,1,71.49,cancelado
+PED-1163,04/05/2025,CUST-016,Curitiba,Esportes,Relógio Esportivo,3,394.79,Concluído
+PED-1214,10/12/2025,CUST-011,São Paulo,Casa e Cozinha,Liquidificador,1,179.10,concluido 
+PED-1187,30/10/2025,CUST-093,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,404.83,concluído
+PED-1159,2025-03-23,CUST-081,Salvador,Livros,Arquitetura Limpa,3,92.45,concluído
+PED-1226,08/04/2025,CUST-027,Brasília,Esportes,Kit Elásticos,1,70.58,CONCLUIDO
+PED-1219,2025-09-07,CUST-105,Porto Alegre,Moda,Boné Clássico,2,60.93,Concluído
+PED-1297,2025-10-04,CUST-082,Salvador,Moda,Boné Clássico,1,57.92, completed 
+PED-1287,24/10/2025,CUST-100,Brasília,Moda,Camiseta Algodão,2,76.62,concluido 
+PED-1142,2025-09-15,CUST-102,Rio de Janeiro, Casa e Cozinha ,Cafeteira Elétrica,4,226.32,concluido 
+PED-1081, 2025-04-27 ,CUST-002,Recife,Livros,Storytelling com Dados,2,106.14,CONCLUIDO
+PED-1274,2025-05-26,CUST-049,São Paulo,Eletrônicos,Webcam Full HD,4,261.85, completed 
+PED-1246,2025-02-28,CUST-095,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,189.36,Concluído
+PED-1279,2025-05-02,CUST-008, São Paulo ,Eletrônicos,Fone Bluetooth,2,195.75, completed 
+PED-1298,2025-04-29,CUST-104,Curitiba,Casa e Cozinha,Liquidificador,2,174.90,CONCLUIDO
+PED-1013,2025-02-08,CUST-094,Belo Horizonte,Eletrônicos,Webcam Full HD,2,240.61, completed 
+PED-1288,2025-11-14,CUST-066, Brasília ,Eletrônicos,Mouse Sem Fio,2,127.75,canceled
+PED-1178,2025-03-28,CUST-018,Salvador,Livros,Storytelling com Dados,4,108.61, cancelled 
+PED-1221,2025-05-17,CUST-058,Curitiba,Moda,Tênis Casual,1,271.37, completed 
+PED-1179, 2025-08-09 ,CUST-084,Brasília,Eletrônicos,Teclado Mecânico,4,345.76,Concluído
+PED-1311,17/10/2025,CUST-013,Recife,Casa e Cozinha,Jogo de Panelas,4,381.07,concluído
+PED-1061,2025-04-15,CUST-067,Rio de Janeiro, Livros ,Storytelling com Dados,3,115.29, completed 
+PED-1100,22/10/2025,CUST-104,São Paulo,Eletrônicos,Webcam Full HD,4,251.44,concluido 
+PED-1223,08/07/2025,CUST-096,Salvador,Livros,SQL Prático,1,75.44, completed 
+PED-1257,2025-10-25,CUST-032,São Paulo,Eletrônicos,Teclado Mecânico,1,334.18,Cancelado
+PED-1191,2025-11-17,CUST-064,Curitiba,Moda,Mochila Urbana,2,199.67,concluido 
+PED-1058,11/05/2025,CUST-047,São Paulo,Eletrônicos,Webcam Full HD,1,238.54,CONCLUIDO
+PED-1315,20/08/2025,CUST-057,São Paulo,Livros,Storytelling com Dados,2,113.88,Cancelado
+PED-1190,2025-08-18,CUST-029,Salvador,Eletrônicos,Mouse Sem Fio,1,130.08,CONCLUIDO
+PED-1245,2025-09-11,CUST-064,Belo Horizonte,Moda,Tênis Casual,1,281.77,CONCLUIDO
+PED-1158,2025-08-26,CUST-102,Recife,Eletrônicos,Webcam Full HD,1,261.57,canceled
+PED-1027,2025-03-06,CUST-034,São Paulo,Livros,SQL Prático,2,75.36,Concluído
+PED-1116,2025-02-11,CUST-083,São Paulo,Casa e Cozinha,Jogo de Panelas,4,389.94,CONCLUIDO
+PED-1280,03/08/2025,CUST-069,Porto Alegre,Livros,SQL Prático,3,74.72,concluído
+PED-1009,2025-07-29,CUST-012,Salvador,Eletrônicos,Teclado Mecânico,2,359.71,concluído
+PED-1139,2025-08-22,CUST-068,Rio de Janeiro,Moda,Mochila Urbana,1,192.17,concluido 
+PED-1224,2025-01-21,CUST-093, Belo Horizonte ,Casa e Cozinha,Jogo de Panelas,1,401.84,CONCLUIDO
+PED-1053,2025-11-22,CUST-107,Recife,Moda,Camiseta Algodão,1,79.62,concluido 
+PED-1076,2025-08-28,CUST-013,Recife,Livros,Python para Análise de Dados,1,119.38,concluido 
+PED-1201,04/05/2025,CUST-058,Belo Horizonte,Moda,Boné Clássico,4,59.49,concluido 
+PED-1287,24/10/2025,CUST-100,Brasília,Moda,Camiseta Algodão,2,76.62,concluido 
+PED-1016,2025-09-27,CUST-028,Curitiba,Esportes,Corda de Pular,1,51.32,Cancelado
+PED-1278,2025-09-24,CUST-012,Porto Alegre,Livros,Arquitetura Limpa,1,93.77,concluído
+PED-1230,2025-05-31,CUST-009,Brasília,Livros,Arquitetura Limpa,4,97.98,CONCLUIDO
+PED-1065,2025-05-14,CUST-052,Fortaleza,Esportes,Corda de Pular,1,47.81,concluido 
+PED-1234,2025-07-03,CUST-002,Porto Alegre,Eletrônicos,"Monitor 24""",2,897.89,concluído
+PED-1240,2025-07-14,CUST-099,São Paulo,Esportes,Garrafa Térmica 1L,1,111.73,pending
+PED-1042,2025-10-13,CUST-031, Rio de Janeiro ,Moda,Boné Clássico,1,57.81,Concluído
+PED-1307,2025-09-21,CUST-003,São Paulo,Eletrônicos,"Monitor 24""",1,866.03,Concluído
+PED-1193,2025-04-18,CUST-091,São Paulo,Casa e Cozinha,Luminária de Mesa,1,91.30, completed 
+PED-1271,2025-05-22,CUST-010,São Paulo,Moda,Jaqueta Corta-Vento,2,239.60,CANCELADO
+PED-1052,2025-10-11,CUST-056,São Paulo,Esportes,Kit Elásticos,2,72.83,concluido 
+PED-1015,2025-01-11,CUST-071, São Paulo ,Casa e Cozinha,Cafeteira Elétrica,1,222.78,concluído
+PED-1172, 2025-09-21 ,CUST-089,São Paulo,Eletrônicos,"Monitor 24""",1,891.39,CONCLUIDO
+PED-1014,2025-12-22,CUST-070,Salvador,Casa e Cozinha,Liquidificador,1,182.99, completed 
+PED-1038,2025-01-12,CUST-032,Fortaleza,Esportes,Garrafa Térmica 1L,1,119.44,concluido 
+PED-1304,2025-06-09,CUST-076,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,185.93, completed 
+PED-1007,28/01/2025,CUST-106,São Paulo,Moda,Camiseta Algodão,1,77.59, PENDENTE 
+PED-1028,14/03/2025,CUST-017,São Paulo,Moda,Tênis Casual,3,271.79,concluído
+PED-1134,04/05/2025,CUST-103,Rio de Janeiro,Livros,Entendendo Algoritmos,3,88.88,pending
+PED-1004,2025-11-11,CUST-094,Belo Horizonte,Eletrônicos,"Monitor 24""",1,881.29,CONCLUIDO
+PED-1207, 2025-06-27 ,CUST-106,Brasília,Esportes,Tapete de Yoga,1,90.83,concluido 
+PED-1109,2025-06-27,CUST-052,Porto Alegre,Livros,Storytelling com Dados,1,104.63, completed 
+PED-1217,2025-07-05,CUST-055,Rio de Janeiro,Casa e Cozinha,Air Fryer 4L,1,468.35,canceled
+PED-1225,2025-11-25,CUST-012,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,357.80, completed 
+PED-1074,2025-05-23,CUST-098,Curitiba,Livros,Storytelling com Dados,3,115.18,concluido 
+PED-1137,17/12/2025,CUST-010,Porto Alegre,Livros,Storytelling com Dados,1,112.65,concluído
+PED-1216,14/08/2025,CUST-043,Curitiba,Livros,Arquitetura Limpa,2,96.13,concluido 
+PED-1229,2025-02-16,CUST-066,Salvador,Moda,Camiseta Algodão,4,78.52,concluído
+PED-1319,2025-05-05,CUST-065,São Paulo,Livros,Entendendo Algoritmos,2,86.11, completed 
+PED-1173,03/06/2025,CUST-029,São Paulo,Casa e Cozinha,Jogo de Panelas,1,398.64,concluido 
+PED-1107,2025-12-27,CUST-008,São Paulo, Moda ,Jaqueta Corta-Vento,2,235.05,concluído
+PED-1106,2025-06-21,CUST-028,Salvador,Eletrônicos,Mouse Sem Fio,1,126.20,concluido 
+PED-1171,2025-03-30,CUST-018,Belo Horizonte,Casa e Cozinha,Cafeteira Elétrica,1,214.08,CONCLUIDO
+PED-1242,2025-05-21,CUST-076,Porto Alegre,Eletrônicos,Mouse Sem Fio,2,131.97,cancelado
+PED-1147,24/03/2025,CUST-080,Salvador,Esportes,Kit Elásticos,3,70.34,cancelado
+PED-1288,2025-11-14,CUST-066, Brasília ,Eletrônicos,Mouse Sem Fio,2,127.75,canceled
+PED-1123,2025-12-05,CUST-025,Rio de Janeiro,Esportes,Relógio Esportivo,1,390.29, completed 
+PED-1144, 2025-03-04 ,CUST-041,Porto Alegre,Livros,Entendendo Algoritmos,2,88.50,canceled
+PED-1286,2025-05-02,CUST-048,São Paulo,Moda,Mochila Urbana,1,199.73,concluído
+PED-1195,2025-02-18,CUST-020,Rio de Janeiro,Esportes,Corda de Pular,1,49.17,cancelado
+PED-1060,23/08/2025,CUST-088,São Paulo,Casa e Cozinha,Luminária de Mesa,4,91.54, completed 
+PED-1166,2025-12-26,CUST-021,Belo Horizonte,Livros,Entendendo Algoritmos,2,92.20,CONCLUIDO
+PED-1258,2025-09-12,CUST-083,São Paulo,Esportes,Kit Elásticos,3,66.93,Pendente
+PED-1092, 2025-06-15 ,CUST-025,Fortaleza, Livros ,Python para Análise de Dados,2,121.60,concluído
+PED-1068,2025-11-23,CUST-043,Belo Horizonte,Livros,Storytelling com Dados,2,108.81,concluído
+PED-1177,2025-10-24,CUST-075,São Paulo,Livros,Storytelling com Dados,2,110.35,concluído
+PED-1149,11/11/2025,CUST-052,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,188.30,CONCLUIDO
+PED-1108,2025-06-08,CUST-091, São Paulo ,Esportes,Kit Elásticos,1,72.43,concluído
+PED-1103,2025-12-12,CUST-107,Porto Alegre, Eletrônicos ,Teclado Mecânico,1,358.67, PENDENTE 
+PED-1112,2025-03-16,CUST-098,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,391.48, completed 
+PED-1161,2025-07-17,CUST-049,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,3,382.87,CONCLUIDO
+PED-1154,2025-06-16,CUST-073,Curitiba,Moda,Boné Clássico,1,59.22, completed 
+PED-1263,2025-08-31,CUST-004,Recife,Moda,Tênis Casual,2,279.11, completed 
+PED-1212,2025-03-22,CUST-079,São Paulo,Livros,Storytelling com Dados,4,109.14,CONCLUIDO
+PED-1071,07/01/2025,CUST-053,São Paulo,Eletrônicos,"Monitor 24""",4,913.19,CONCLUIDO
+PED-1295,2025-05-20,CUST-036,Rio de Janeiro,Moda,Jaqueta Corta-Vento,1,235.08,canceled
+PED-1233,2025-03-21,CUST-051,Porto Alegre, Casa e Cozinha ,Jogo de Panelas,2,396.92,concluido 
+PED-1151,2025-05-09,CUST-050,Brasília,Livros,Arquitetura Limpa,4,98.72,canceled
+PED-1176,03/07/2025,CUST-008,Belo Horizonte,Esportes,Relógio Esportivo,1,381.35,CONCLUIDO
+PED-1204,2025-11-25,CUST-002,Rio de Janeiro,Livros,Python para Análise de Dados,2,120.61,Pendente
+PED-1141, 2025-07-03 ,CUST-012,Brasília,Moda,Mochila Urbana,2,200.90,CONCLUIDO
+PED-1128,2025-02-25,CUST-037,São Paulo,Eletrônicos,Fone Bluetooth,1,192.54,concluído
+PED-1215,2025-07-06,CUST-009,Rio de Janeiro,Eletrônicos,Fone Bluetooth,3,192.71,Concluído
+PED-1197,2025-11-20,CUST-083, Salvador ,Esportes,Garrafa Térmica 1L,3,119.82, completed 
+PED-1296,13/01/2025,CUST-064,Fortaleza,Moda,Camiseta Algodão,1,81.79, completed 
+PED-1165, 2025-04-22 ,CUST-086,Recife,Casa e Cozinha,Air Fryer 4L,1,455.02,concluído
+PED-1199,2025-02-07,CUST-021,Curitiba,Esportes,Relógio Esportivo,2,400.62,Concluído
+PED-1054,2025-07-20,CUST-046,Brasília,Moda,Mochila Urbana,3,203.92,concluído
+PED-1066,2025-04-17,CUST-087,Brasília,Esportes,Corda de Pular,4,52.39,CONCLUIDO
+PED-1089,2025-09-14,CUST-060,Recife,Moda,Camiseta Algodão,1,76.27,concluido 
+PED-1091,2025-05-06,CUST-089,Rio de Janeiro,Livros,Entendendo Algoritmos,4,93.10,CONCLUIDO
+PED-1261,2025-11-30,CUST-062,São Paulo,Moda,Camiseta Algodão,1,77.50,canceled
+PED-1248,2025-09-29,CUST-007,São Paulo,Esportes,Garrafa Térmica 1L,4,110.04,CONCLUIDO
+PED-1222,2025-06-22,CUST-108,Belo Horizonte,Casa e Cozinha,Cafeteira Elétrica,2,226.41,concluído
+PED-1284,2025-12-15,CUST-014,Curitiba,Eletrônicos,Mouse Sem Fio,3,133.90,CANCELADO
+PED-1025,27/09/2025,CUST-071,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,363.12,Concluído
+PED-1272,2025-02-03,CUST-033,Salvador,Eletrônicos,Fone Bluetooth,1,194.32,pending
+PED-1003,2025-11-10,CUST-090,Belo Horizonte,Moda,Jaqueta Corta-Vento,1,235.03,concluido 
+PED-1256,2025-02-15,CUST-032,Fortaleza, Livros ,SQL Prático,1,73.39,Cancelado
+PED-1069,23/12/2025,CUST-052,Brasília,Eletrônicos,Webcam Full HD,1,238.76, completed 
+PED-1259,2025-12-06,CUST-107,Brasília,Eletrônicos,Fone Bluetooth,4,181.37,pending
+PED-1305,2025-03-08,CUST-063,Rio de Janeiro,Casa e Cozinha,Air Fryer 4L,4,478.20,Concluído
+PED-1231,2025-08-19,CUST-063,Salvador,Eletrônicos,Fone Bluetooth,1,195.29,concluído
+PED-1064,2025-08-11,CUST-083,São Paulo,Moda,Jaqueta Corta-Vento,1,221.35, completed 
+PED-1317,27/11/2025,CUST-067,Curitiba,Esportes,Garrafa Térmica 1L,1,117.61,concluido 
+PED-1213,2025-10-04,CUST-029,Belo Horizonte,Livros,Entendendo Algoritmos,2,90.70,CONCLUIDO
+PED-1056,2025-07-15,CUST-068,Rio de Janeiro,Esportes,Kit Elásticos,1,69.58,Concluído
+PED-1174,2025-11-09,CUST-106,São Paulo, Casa e Cozinha ,Luminária de Mesa,3,91.51,CONCLUIDO
+PED-1098,2025-09-03,CUST-013,Brasília,Eletrônicos,Webcam Full HD,2,242.78,Concluído
+PED-1235,2025-11-29,CUST-018,Rio de Janeiro,Casa e Cozinha,Air Fryer 4L,1,461.91,Concluído
+PED-1111,2025-09-13,CUST-068,Belo Horizonte,Moda,Mochila Urbana,2,206.28,Cancelado
+PED-1202,13/10/2025,CUST-011,Rio de Janeiro,Livros,Arquitetura Limpa,2,93.16,concluído
+PED-1062,2025-10-30,CUST-081,São Paulo,Eletrônicos,Teclado Mecânico,1,351.32,concluido 
+PED-1097,2025-02-09,CUST-078,São Paulo,Casa e Cozinha,Liquidificador,2,181.44,concluido 
+PED-1101,2025-11-26,CUST-093,São Paulo,Moda,Boné Clássico,1,57.53,Concluído
+PED-1131,06/11/2025,CUST-045,Rio de Janeiro,Eletrônicos,Webcam Full HD,2,245.71, completed 
+PED-1318,2025-09-06,CUST-002,Porto Alegre,Casa e Cozinha,Luminária de Mesa,3,98.86,cancelado
+PED-1210,2025-07-25,CUST-082,Rio de Janeiro,Moda,Jaqueta Corta-Vento,2,235.62, completed 
+PED-1072,26/12/2025,CUST-032,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,392.87,Concluído
+PED-1253,2025-01-31,CUST-085,Fortaleza,Casa e Cozinha,Liquidificador,1,176.57,CANCELADO
+PED-1085,15/05/2025,CUST-057,São Paulo,Moda,Jaqueta Corta-Vento,1,224.31,Concluído
+PED-1024,2025-05-28,CUST-009,Recife,Moda,Mochila Urbana,1,206.57, completed 
+PED-1055,2025-06-18,CUST-072,Salvador,Livros,Entendendo Algoritmos,1,85.56,concluido 
+PED-1192,10/03/2025,CUST-070,Belo Horizonte,Esportes,Garrafa Térmica 1L,1,118.90,concluído
+PED-1268,20/02/2025,CUST-039,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,2,406.92,Concluído
+PED-1281, 2025-09-30 ,CUST-080,São Paulo,Livros,Arquitetura Limpa,4,91.74,Concluído
+PED-1150,2025-10-20,CUST-045,Fortaleza,Casa e Cozinha,Liquidificador,1,172.82,concluído
+PED-1182,2025-01-22,CUST-057,São Paulo,Casa e Cozinha,Cafeteira Elétrica,1,230.75, completed 
+PED-1175,12/08/2025,CUST-065,São Paulo,Esportes,Tapete de Yoga,1,93.09,Concluído
+PED-1002,2025-04-12,CUST-065,Curitiba,Esportes,Tapete de Yoga,2,91.71,concluido 
+PED-1114,2025-01-19,CUST-048,Brasília,Eletrônicos,Fone Bluetooth,2,190.03, completed 
+PED-1050,2025-12-16,CUST-026,São Paulo,Casa e Cozinha,Cafeteira Elétrica,2,215.54,concluído
+PED-1059,2025-07-22,CUST-002, Curitiba ,Livros,Entendendo Algoritmos,1,87.06,concluido 
+PED-1232, 2025-12-29 ,CUST-055,São Paulo,Casa e Cozinha,Liquidificador,1,187.68,CONCLUIDO
+PED-1187,30/10/2025,CUST-093,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,404.83,concluído
+PED-1243,05/09/2025,CUST-008,Rio de Janeiro,Casa e Cozinha,Cafeteira Elétrica,1,211.92,concluido 
+PED-1308,2025-06-24,CUST-013,Porto Alegre,Moda,Boné Clássico,2,57.73,cancelado
